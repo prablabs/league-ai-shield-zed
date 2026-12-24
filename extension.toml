@@ -1,0 +1,14 @@
+id = "league-ai-shield"
+name = "League AI Shield"
+version = "0.1.0"
+schema_version = 1
+authors = ["League Softwares"]
+description = "Warns about .env secrets AI assistants can open, secrets written in code and risky MCP settings, with a quick fix to hide .env files from AI assistants. Runs locally."
+repository = "https://github.com/prablabs/league-ai-shield-zed"
+
+[language_servers.league-ai-shield]
+name = "League AI Shield"
+languages = [
+  "Shell Script", "Dotenv", "JavaScript", "TypeScript", "TSX", "JSON", "JSONC", "YAML", "TOML", "Python", "Ruby",
+  "Go", "Rust", "Java", "Kotlin", "C#", "PHP", "Swift", "Dart", "Elixir", "Terraform", "SQL", "XML", "INI",
+]
