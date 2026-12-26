@@ -1,6 +1,6 @@
 id = "league-ai-shield"
 name = "League AI Shield"
-version = "0.1.0"
+version = "0.1.1"
 schema_version = 1
 authors = ["League Softwares"]
 description = "Warns about .env secrets AI assistants can open, secrets written in code and risky MCP settings, with a quick fix to hide .env files from AI assistants. Runs locally."
